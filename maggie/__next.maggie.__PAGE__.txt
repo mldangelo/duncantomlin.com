@@ -1,5 +1,30 @@
 1:"$Sreact.fragment"
-2:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
-3:"$Sreact.suspense"
-0:{"buildId":"hcfHwLeuBDDznzmrbX86T","rsc":["$","$1","c",{"children":[["$","h1",null,{"children":"Maggie, I'm so sorry I haven't done the dishes yet, but I love you!"}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
-4:null
+2:"/_next/static/chunks/0q6ccjn0u8rj8.js"
+3:I[31362,["$2"],"default"]
+4:I[50401,["$2"],"default"]
+5:I[88589,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:I[13642,["$2"],"default"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+:HL["/_next/static/chunks/2nadp2td9vne1.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","h1",null,{"children":"Maggie, I'm so sorry I haven't done the dishes yet, but I love you!"}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"maggie","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2nadp2td9vne1.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0q6ccjn0u8rj8.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{}]]}],["$","body",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"main-content","children":["$","div",null,{"className":"container content","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#2563eb"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Duncan Tomlin"}],["$","meta","1",{"name":"description","content":"New York based curatorial researcher and art historian. Elaborate metaphors; whimsical idealism; art historical perspectives; sweet little barrels; aspirational kickflips."}],["$","meta","2",{"name":"author","content":"Duncan Tomlin"}],["$","meta","3",{"name":"keywords","content":"Duncan Tomlin,curatorial researcher,art historian,New York"}],["$","meta","4",{"property":"og:title","content":"Duncan Tomlin"}],["$","meta","5",{"property":"og:description","content":"New York based curatorial researcher and art historian. Elaborate metaphors; whimsical idealism; art historical perspectives; sweet little barrels; aspirational kickflips."}],["$","meta","6",{"property":"og:site_name","content":"Duncan Tomlin"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Duncan Tomlin"}],["$","meta","11",{"name":"twitter:description","content":"New York based curatorial researcher and art historian. Elaborate metaphors; whimsical idealism; art historical perspectives; sweet little barrels; aspirational kickflips."}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$a"}},"a":"$@18","u":"$@19","b":"72vPSox_VU7mUutcgMdy9"}
+11:null
+a:300
+19:true
+a:C
+18:0
+c:"$undefined"
+9:"$undefined"
+17:"$undefined"
+12:"$undefined"
