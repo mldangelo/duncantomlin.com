@@ -1,11 +1,23 @@
 import { render, screen } from '@testing-library/react';
 import Navigation from '@/components/Navigation';
 
+let mockPathname = '/';
 jest.mock('next/navigation', () => ({
-  usePathname: () => '/',
+  usePathname: () => mockPathname,
 }));
 
 describe('Navigation', () => {
+  beforeEach(() => {
+    mockPathname = '/';
+  });
+
+  it('marks the current page with the trailing slash the export adds', () => {
+    mockPathname = '/contact/';
+    render(<Navigation />);
+    expect(screen.getByText('Contact')).toHaveClass('is-active');
+    expect(screen.getByText('Duncan Tomlin')).not.toHaveClass('is-active');
+  });
+
   it('renders the home link', () => {
     render(<Navigation />);
     expect(screen.getByText('Duncan Tomlin')).toBeInTheDocument();
